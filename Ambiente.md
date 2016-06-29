@@ -1,9 +1,9 @@
 # sublime 
 + instalação
   + Terminal     
-    `sudo add-apt-repository ppa:webupd8team/sublime-text-3
-     sudo apt-get update
-     sudo apt-get install sublime-text-installer`
+>      sudo add-apt-repository ppa:webupd8team/sublime-text-3
+>      sudo apt-get update
+>      sudo apt-get install sublime-text-installer
   + [Download do site](https://www.sublimetext.com/3)
 + configurar
   + Preferences Settings - User 
