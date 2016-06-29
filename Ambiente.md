@@ -6,9 +6,8 @@
      sudo apt-get install sublime-text-installer`
   + [Download do site](https://www.sublimetext.com/3)
 + configurar
-  + [`Preferences` > Settings - User] 
-     
-     >  "font_face": "Source Code Pro",
+  + Preferences > Settings - User 
+>       "font_face": "Source Code Pro",
 >       "font_size": 12,
 >       "ignored_packages": ["Vintage"],
 >       "tab_size": 2,
@@ -18,9 +17,11 @@
 >       "bold_folder_labels": true,
 >       "save_on_focus_lost": true,
 >       "highlight_line": true
+
 # packages: TypeScript v.1.14, imba v0.2.11, EditorConfig
 
 # npm install
+
 # npm run dev
 
 
