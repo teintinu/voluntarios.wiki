@@ -6,8 +6,9 @@
 >      sudo apt-get update
 >      sudo apt-get install sublime-text-installer
   + [Download do site](https://www.sublimetext.com/3)
+
 + configurar
-  + Preferences  Settings - User
+  + Preferences Settings - User
 
 >       "font_face": "Source Code Pro",
 >       "font_size": 12,
