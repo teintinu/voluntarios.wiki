@@ -1,9 +1,9 @@
 # sublime 
 + instalação
-  + Terminal 
-    sudo add-apt-repository ppa:webupd8team/sublime-text-3
-    sudo apt-get update
-    sudo apt-get install sublime-text-installer
+  + Terminal     
+    `sudo add-apt-repository ppa:webupd8team/sublime-text-3
+     sudo apt-get update
+     sudo apt-get install sublime-text-installer`
 + configurar
 
 ## packages: TypeScript v.1.14, imba v0.2.11, EditorConfig
