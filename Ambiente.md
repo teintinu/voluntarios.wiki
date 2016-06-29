@@ -1,4 +1,7 @@
 # sublime 
++ baixar
++ configurar
+
 ## packages: TypeScript v.1.14, imba v0.2.11, EditorConfig
 
 # npm install
